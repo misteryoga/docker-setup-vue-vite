@@ -1,0 +1,14 @@
+# version: '3.8'
+
+services:
+  vue-vite:
+    container_name: vue-vite
+    build: .
+    ports:
+      - "5173:5173"
+    volumes:
+      - .:/app
+      - node_modules_vue_data:/app/node_modules
+
+volumes:
+  node_modules_vue_data:
